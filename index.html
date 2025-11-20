@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hariks Systems — Powder Coating | Hyderabad</title>
+  <meta name="description" content="Hariks Systems - Professional powder coating, sand blasting and metal finishing in Hyderabad, Telangana." />
+
+  <style>
+    :root{
+      --blue:#0d6efd;
+      --dark:#063a7a;
+      --muted:#6c757d;
+      --bg:#f8fbff;
+      --white:#ffffff;
+      --max-width:1100px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0b1720;line-height:1.45}
+    .container{max-width:var(--max-width);margin:0 auto;padding:24px}
+
+    /* Header */
+    header{background:linear-gradient(90deg,var(--white),#eaf4ff);position:sticky;top:0;z-index:60;border-bottom:1px solid rgba(13,110,253,0.06)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 24px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:8px;background:linear-gradient(135deg,var(--blue),var(--dark));display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:700;font-size:18px}
+    .brand h1{margin:0;font-size:18px}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    nav a{color:var(--dark);text-decoration:none;font-weight:600}
+    .cta{background:var(--blue);color:var(--white);padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:44px 0}
+    .hero h2{font-size:34px;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .cards{display:flex;gap:12px}
+    .card{background:var(--white);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(11,23,32,0.04);min-width:140px}
+    .hero-visual{border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(6,58,122,0.06)}
+    .hero-visual img{display:block;width:100%;height:100%;object-fit:cover}
+
+    /* Services */
+    .section{padding:32px 0}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .service{background:linear-gradient(180deg,var(--white),#f2fbff);padding:18px;border-radius:10px;border:1px solid rgba(13,110,253,0.06)}
+    .service h3{margin:0 0 10px}
+    .service p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Gallery */
+    .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+    .gallery-grid img{width:100%;height:140px;object-fit:cover;border-radius:8px;display:block}
+
+    /* Contact */
+    .contact-card{background:var(--white);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+    .contact-row{display:flex;gap:16px;flex-wrap:wrap}
+    .contact-item{flex:1;min-width:160px}
+
+    footer{padding:20px 0;color:var(--muted);font-size:14px;border-top:1px solid rgba(13,110,253,0.04)}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      nav ul{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">HS</div>
+        <div>
+          <h1>Hariks Systems</h1>
+          <div style="font-size:13px;color:var(--muted)">Powder Coating • Hyderabad, Telangana</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="cta" href="tel:9999999999">Call: 9999999999</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div>
+        <h2>Professional Powder Coating & Metal Finishing</h2>
+        <p>Hariks Systems provides high-quality powder coating, sand blasting and metal finishing services in Hyderabad. Durable finishes, wide color range, and fast turnaround for both industrial and consumer projects.</p>
+
+        <div class="cards">
+          <div class="card">
+            <strong>Quick Turnaround</strong>
+            <div style="font-size:13px;color:var(--muted)">Small & bulk jobs handled</div>
+          </div>
+          <div class="card">
+            <strong>Durable Finish</strong>
+            <div style="font-size:13px;color:var(--muted)">Weather & scratch resistant</div>
+          </div>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:12px">
+          <a class="cta" href="#contact">Get a Quote</a>
+          <a style="padding:10px 14px;border-radius:8px;background:transparent;border:1px solid rgba(13,110,253,0.12);text-decoration:none;font-weight:700;color:var(--dark)" href="#services">Our Services</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="powder coating machine">
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Services</h2>
+      <p style="color:var(--muted)">We offer a full suite of surface finishing services tailored to your needs.</p>
+
+      <div class="services" style="margin-top:14px">
+        <div class="service">
+          <h3>Powder Coating</h3>
+          <p>Durable polyester & epoxy powders for indoor/outdoor applications. Custom colors and textures available.</p>
+        </div>
+
+        <div class="service">
+          <h3>Sand Blasting</h3>
+          <p>Surface preparation for superior adhesion and rust removal using controlled blasting methods.</p>
+        </div>
+
+        <div class="service">
+          <h3>Spray Painting</h3>
+          <p>Complementary liquid spray painting for parts where powder curing is not suitable.</p>
+        </div>
+
+        <div class="service">
+          <h3>Metal Finishing</h3>
+          <p>Finishing, polishing and protective coatings to achieve functional and aesthetic surfaces.</p>
+        </div>
+
+        <div class="service">
+          <h3>Industrial Coating</h3>
+          <p>Large-scale and heavy-duty coatings for industrial equipment and structures.</p>
+        </div>
+
+        <div class="service">
+          <h3>Other Services</h3>
+          <p>Custom requests — send details and we'll provide a tailored solution.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <h2>Gallery (Sample Images)</h2>
+      <p style="color:var(--muted)">Sample photos showing typical powder coated parts and the workshop.</p>
+
+      <div class="gallery-grid" style="margin-top:12px">
+        <img src="https://images.unsplash.com/photo-1581579181646-1dc2e9a4b6aa?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="coated wheel">
+        <img src="https://images.unsplash.com/photo-1519241047957-be31d7379a5d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="metal frames">
+        <img src="https://images.unsplash.com/photo-1519074002996-a69e7ac46a42?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="workshop equipment">
+        <img src="https://images.unsplash.com/photo-1602524206324-1a0a9f2a7a7f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="finished parts">
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div style="display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:12px">
+        <div>
+          <div class="contact-card">
+            <h3>Get in touch</h3>
+            <p style="color:var(--muted)">Share your job details (dimensions, quantity, material) and we will reply with a cost and lead time.</p>
+
+            <div class="contact-row" style="margin-top:12px">
+              <div class="contact-item">
+                <strong>Phone</strong>
+                <div>+91 99999 99999</div>
+              </div>
+              <div class="contact-item">
+                <strong>Email</strong>
+                <div><a href="mailto:harish123@gmail.com">harish123@gmail.com</a></div>
+              </div>
+              <div class="contact-item">
+                <strong>Location</strong>
+                <div>Hyderabad, Telangana</div>
+              </div>
+            </div>
+
+            <div style="margin-top:14px">
+              <a class="cta" href="tel:9999999999">Call Now</a>
+              <a style="margin-left:8px;padding:10px 14px;border-radius:8px;background:transparent;border:1px solid rgba(13,110,253,0.12);text-decoration:none;font-weight:700;color:var(--dark)" href="mailto:harish123@gmail.com">Email Us</a>
+            </div>
+          </div>
+
+          <div style="margin-top:12px;font-size:13px;color:var(--muted)">Working hours: Mon - Sat • 9:00 AM - 6:00 PM</div>
+        </div>
+
+        <div>
+          <div class="contact-card">
+            <h3>Send a quick message</h3>
+            <form onsubmit="handleForm(event)">
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <input id="name" placeholder="Your name" style="padding:10px;border-radius:8px;border:1px solid #e6eefc" required>
+                <input id="email" type="email" placeholder="Email" style="padding:10px;border-radius:8px;border:1px solid #e6eefc" required>
+                <input id="phone" placeholder="Phone" style="padding:10px;border-radius:8px;border:1px solid #e6eefc" required>
+                <textarea id="message" placeholder="Project details (size, qty, material)" rows="4" style="padding:10px;border-radius:8px;border:1px solid #e6eefc" required></textarea>
+                <button type="submit" class="cta">Send Message</button>
+              </div>
+            </form>
+            <div id="formStatus" style="margin-top:10px;color:var(--muted);font-size:13px"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer style="margin-top:28px;text-align:center">
+      <div style="max-width:800px;margin:0 auto;color:var(--muted)">© <strong>Hariks Systems</strong> — Powder Coating Services • Hyderabad, Telangana</div>
+    </footer>
+  </main>
+
+  <script>
+    function handleForm(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const phone=document.getElementById('phone').value.trim();
+      const message=document.getElementById('message').value.trim();
+      // Fallback: open mailto so user can send from their email client
+      const subject = encodeURIComponent('Request from website: ' + name);
+      const body = encodeURIComponent('Name: '+name+'\nPhone: '+phone+'\nEmail: '+email+'\n\nMessage:\n'+message);
+      const mailto = mailto:harish123@gmail.com?subject=${subject}&body=${body};
+      window.location.href = mailto;
+      document.getElementById('formStatus').textContent = 'Opening your email client to send the message...';
+    }
+
+    // Smooth scroll for anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        e.preventDefault();
+        const id=this.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+  </script>
+</body>
+</html>
